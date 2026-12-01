@@ -28,6 +28,8 @@ Everything works, and the rear cover still closes. The only sacrifice was the po
 
 > **Disclaimer 2** - This project requires soldering/desoldering skills and knowing how to use a multimeter.
 
+> **Disclaimer 3_Q4.2026** - I’m not very happy with my modified fan: its settings somehow got reset, and now it’s noisy. I don’t think it should have been installed at all.
+
 ## Let's start with shopping — here's what you'll need:
 
 ### 0. iMac 27" Retina 5K. Mine is specifically a 2017.
